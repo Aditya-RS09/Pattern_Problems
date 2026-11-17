@@ -1,0 +1,15 @@
+What is Java?
+ans = Java is a coding language. It is used to develop apps, websites, and web development projects, and it is used in backends as well. For this, you can write the code once, and you can run it on any system. The only thing required for every system is JVM (Java Virtual Machine). 
+
+What are the main features of Java?
+ans= Sir, the Java code is very simple and easy to learn. You can get the idea about what the code is and what the code is about, and it is platform independent. It is multithreading as well. You can do multitask, and The memory gets cleaned automatically. 
+
+
+Q4. Why is Java platform independent?
+Ans= When we compile the Java code, it converts that Java code into bytecode, and to run the same code on a different platform, we just need the JVM Java virtual machine to run that code because the code is already converted into bytecode This is why we called it "write once and run anywhere."
+
+
+Q7. What are the 8 primitive data types?
+int, boolean, string, short, long, char, Double, byte 
+
+Q8. What are wrapper classes, autoboxing, and unboxing?
