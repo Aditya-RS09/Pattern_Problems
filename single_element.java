@@ -7,28 +7,39 @@ public class single_element {
 
         while(start<=end){
             int mid=start+(end-start)/2;
+            //if the array size is 1
+            if(nums.length==1){
+                System.out.println(nums[0]);
+            }
+            if(mid==0 && nums[mid]!=nums[mid+1]){
+                System.out.println(nums[mid]);
+            }
+            if(mid==nums.length-1 && nums[mid]!=nums[mid-1]){
+                System.out.println(nums[mid]);
+            }
 
             if(nums[mid]!=nums[mid-1] && nums[mid]!=nums[mid+1]){
                 System.out.println(nums[mid]);
             }
 
             if(mid%2==0){
-                if(nums[mid]==nums[mid-1]){
-                end=mid-1;
-                }
-                else{
-                start=mid+1;
-                }
-
-            }else{
-                if(nums[mid]==nums[mid+1]){
+               if(nums[mid]==nums[mid+1]){  // this is for even array
                     start=mid+1;
                 }else{
+                    end=mid-1;
+                }
+            }else{
+                
+                if(nums[mid]==nums[mid-1]){  // this is for odd array
+                    start=mid+1;
+                }
+                else{
                     end=mid-1;
                 }
             }
     
         }
+        
         
     }
 }
