@@ -16,5 +16,5 @@ public class remvoeSimilar {
         }
         System.out.println(k);
 
-    }`
+    }
 }
